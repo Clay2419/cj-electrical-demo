@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>C&J Electrical | Licensed Electricians — Hattiesburg, MS</title>
+<meta name="description" content="C&J Electrical — Licensed, insured electricians serving Hattiesburg, MS. Residential & commercial. Free estimates. 24/7 emergency. Call (111) 111-1111.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;font-size:16px}
+body{font-family:'Inter',sans-serif;background:#fff;color:#1a1a1a;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{text-decoration:none;color:inherit}
+:root{
+  --o:#E85D04;--od:#C04B00;--ol:#FF8534;
+  --blk:#111;--dk:#1C1C1C;--md:#2E2E2E;
+  --tx:#1a1a1a;--mu:#666;--lt:#F5F5F3;--bd:#E8E8E8;--wh:#fff
+}
+.container{max-width:1160px;margin:0 auto;padding:0 24px}
+
+/* TOPBAR */
+.topbar{background:var(--blk);padding:9px 0;text-align:center;font-size:13px;font-weight:500;color:rgba(255,255,255,.7);letter-spacing:.3px}
+.topbar a{color:var(--ol)}
+.topbar strong{color:#fff}
+
+/* NAV */
+.nav-wrap{position:sticky;top:0;z-index:200;background:var(--dk);border-bottom:3px solid var(--o);box-shadow:0 2px 20px rgba(0,0,0,.4)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.nav-logo{display:flex;align-items:center;gap:12px;flex-shrink:0}
+.logo-icon{width:42px;height:42px;background:var(--o);display:flex;align-items:center;justify-content:center;font-size:20px;flex-shrink:0}
+.logo-txt{font-family:'Oswald',sans-serif;font-weight:700;font-size:20px;color:#fff;letter-spacing:1px;line-height:1.1}
+.logo-txt span{display:block;font-size:10px;font-weight:400;letter-spacing:2px;color:rgba(255,255,255,.45);font-family:'Inter',sans-serif;text-transform:uppercase}
+.nav-links{display:flex;align-items:center;gap:4px;list-style:none}
+.nav-links a{font-size:13px;font-weight:600;letter-spacing:.8px;text-transform:uppercase;color:rgba(255,255,255,.6);padding:8px 12px;border-radius:3px;transition:color .15s,background .15s;white-space:nowrap}
+.nav-links a:hover{color:#fff;background:rgba(255,255,255,.07)}
+.nav-cta{display:flex;align-items:center;gap:8px;background:var(--o);color:#fff;font-family:'Oswald',sans-serif;font-weight:600;font-size:16px;letter-spacing:.5px;padding:10px 20px;white-space:nowrap;transition:background .15s;flex-shrink:0}
+.nav-cta:hover{background:var(--od)}
+.burger{display:none;flex-direction:column;justify-content:center;gap:5px;width:40px;height:40px;cursor:pointer;padding:6px;border-radius:4px}
+.burger:hover{background:rgba(255,255,255,.08)}
+.burger span{display:block;width:100%;height:2px;background:#fff;border-radius:2px;transition:all .3s}
+.burger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger.open span:nth-child(2){opacity:0;transform:scaleX(0)}
+.burger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.mob-nav{display:none;position:fixed;inset:0;top:71px;background:var(--blk);z-index:199;padding:24px;flex-direction:column;gap:4px;overflow-y:auto}
+.mob-nav.open{display:flex}
+.mob-nav a{font-family:'Oswald',sans-serif;font-size:22px;font-weight:500;color:rgba(255,255,255,.8);letter-spacing:1px;text-transform:uppercase;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.07);transition:color .15s}
+.mob-nav a:hover{color:var(--ol)}
+.mob-cta{margin-top:20px;background:var(--o);color:#fff!important;text-align:center;padding:16px;font-size:20px!important;border-bottom:none!important}
+
+/* HERO */
+.hero{background:var(--blk);position:relative;overflow:hidden;min-height:560px;display:flex;align-items:center}
+.hero-pattern{position:absolute;inset:0;background-image:radial-gradient(rgba(232,93,4,.06) 1px,transparent 1px);background-size:32px 32px;pointer-events:none}
+.hero-slash{position:absolute;top:0;right:-80px;bottom:0;width:50%;background:var(--dk);clip-path:polygon(14% 0%,100% 0%,100% 100%,0% 100%)}
+.hero-inner{position:relative;z-index:3;display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;padding:80px 0}
+.hero-tag{display:inline-flex;align-items:center;gap:8px;background:rgba(232,93,4,.15);border:1px solid rgba(232,93,4,.4);color:var(--ol);font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;padding:6px 14px;margin-bottom:20px}
+.hero-tag::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--ol);animation:pulse 1.8s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.3;transform:scale(.7)}}
+.hero h1{font-family:'Oswald',sans-serif;font-weight:700;font-size:clamp(40px,5.5vw,70px);line-height:1.0;color:#fff;text-transform:uppercase;letter-spacing:-.5px;margin-bottom:18px}
+.hero h1 em{font-style:normal;color:var(--o);display:block}
+.hero-desc{font-size:17px;line-height:1.7;color:rgba(255,255,255,.55);margin-bottom:28px;max-width:480px}
+.hero-btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn-o{display:inline-flex;align-items:center;gap:9px;background:var(--o);color:#fff;font-family:'Oswald',sans-serif;font-weight:600;font-size:16px;letter-spacing:1px;text-transform:uppercase;padding:14px 26px;border:2px solid var(--o);cursor:pointer;transition:background .15s,transform .1s;white-space:nowrap}
+.btn-o:hover{background:var(--od);border-color:var(--od);transform:translateY(-1px)}
+.btn-wh{display:inline-flex;align-items:center;gap:9px;background:transparent;color:#fff;font-family:'Oswald',sans-serif;font-weight:500;font-size:16px;letter-spacing:1px;text-transform:uppercase;padding:14px 26px;border:2px solid rgba(255,255,255,.22);cursor:pointer;transition:border-color .15s;white-space:nowrap}
+.btn-wh:hover{border-color:rgba(255,255,255,.6)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(255,255,255,.07);margin-top:32px}
+.hstat{background:rgba(255,255,255,.04);padding:18px 14px;text-align:center}
+.hstat-n{font-family:'Oswald',sans-serif;font-size:30px;font-weight:700;color:var(--o);line-height:1}
+.hstat-l{font-size:11px;color:rgba(255,255,255,.4);margin-top:4px;letter-spacing:.5px;text-transform:uppercase}
+/* trust card */
+.trust-card{background:#fff;padding:28px;border-left:5px solid var(--o)}
+.trust-card h3{font-family:'Oswald',sans-serif;font-size:17px;font-weight:600;text-transform:uppercase;letter-spacing:1px;margin-bottom:16px;color:var(--blk)}
+.tr{display:flex;align-items:center;gap:11px;font-size:14px;font-weight:500;color:var(--tx);padding:7px 0;border-bottom:1px solid var(--bd)}
+.tr:last-child{border-bottom:none}
+.chk{width:22px;height:22px;background:var(--o);color:#fff;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;flex-shrink:0}
+
+/* STRIP */
+.strip{background:var(--o)}
+.strip-in{display:flex;align-items:stretch;flex-wrap:wrap}
+.si{flex:1;min-width:160px;display:flex;align-items:center;justify-content:center;gap:9px;padding:15px 20px;font-family:'Oswald',sans-serif;font-size:14px;font-weight:500;color:rgba(255,255,255,.95);letter-spacing:.8px;text-transform:uppercase;border-right:1px solid rgba(255,255,255,.18);text-align:center}
+.si:last-child{border-right:none}
+.si-ico{font-size:17px;flex-shrink:0}
+
+/* SECTIONS */
+.sec{padding:84px 0}
+.sec-lt{background:var(--lt)}
+.sec-dk{background:var(--dk);color:#fff}
+.sec-blk{background:var(--blk);color:#fff}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:11px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--o);margin-bottom:10px}
+.eyebrow::before{content:'';display:block;width:26px;height:2px;background:var(--o)}
+.sec-h{font-family:'Oswald',sans-serif;font-size:clamp(30px,4vw,50px);font-weight:700;line-height:1.05;text-transform:uppercase;letter-spacing:-.5px}
+.sec-p{font-size:16px;line-height:1.7;color:var(--mu);margin-top:12px;max-width:540px}
+.sec-p-lt{color:rgba(255,255,255,.45)}
+
+/* SERVICES */
+.srv-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:48px}
+.srv{background:#fff;border:1px solid var(--bd);padding:28px;position:relative;overflow:hidden;transition:box-shadow .2s,transform .2s}
+.srv::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:var(--o);transform:scaleX(0);transform-origin:left;transition:transform .25s}
+.srv:hover::before{transform:scaleX(1)}
+.srv:hover{box-shadow:0 8px 36px rgba(0,0,0,.1);transform:translateY(-3px)}
+.srv-ico{width:50px;height:50px;background:#FFF4ED;display:flex;align-items:center;justify-content:center;font-size:22px;margin-bottom:16px;border-radius:3px}
+.srv-t{font-family:'Oswald',sans-serif;font-size:18px;font-weight:600;text-transform:uppercase;letter-spacing:.5px;margin-bottom:8px;color:var(--blk)}
+.srv-d{font-size:14px;line-height:1.75;color:var(--mu)}
+.srv-lnk{display:inline-flex;align-items:center;gap:5px;font-size:13px;font-weight:600;color:var(--o);margin-top:12px;letter-spacing:.5px}
+
+/* WHY */
+.why-grid{display:grid;grid-template-columns:1fr 1fr;gap:68px;align-items:center}
+.why-vis{position:relative}
+.why-img{background:var(--md);aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;flex-direction:column;gap:8px;color:rgba(255,255,255,.12)}
+.why-img svg{opacity:.12}
+.why-img span{font-size:12px;letter-spacing:1px;text-transform:uppercase;opacity:.35;color:rgba(255,255,255,.5)}
+.why-acc{position:absolute;bottom:-22px;right:-22px;width:160px;height:120px;background:var(--o);z-index:-1}
+.why-badge{position:absolute;bottom:18px;left:18px;background:var(--o);color:#fff;padding:12px 18px;font-family:'Oswald',sans-serif}
+.wb-n{font-size:32px;font-weight:700;line-height:1}
+.wb-l{font-size:11px;letter-spacing:1px;text-transform:uppercase;opacity:.85;margin-top:2px}
+.why-pts{margin-top:32px;display:flex;flex-direction:column}
+.wpt{display:flex;gap:16px;padding:20px 0;border-bottom:1px solid var(--bd);align-items:flex-start}
+.wpt:first-child{border-top:1px solid var(--bd)}
+.wn{width:38px;height:38px;background:var(--o);color:#fff;font-family:'Oswald',sans-serif;font-weight:700;font-size:15px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.wpt-t{font-weight:600;font-size:15px;margin-bottom:3px}
+.wpt-d{font-size:14px;color:var(--mu);line-height:1.6}
+
+/* PROCESS */
+.proc-grid{display:grid;grid-template-columns:repeat(4,1fr);margin-top:48px;position:relative}
+.proc-grid::before{content:'';position:absolute;top:35px;left:calc(12.5% + 20px);right:calc(12.5% + 20px);height:2px;background:repeating-linear-gradient(90deg,var(--o) 0,var(--o) 12px,transparent 12px,transparent 24px)}
+.pstep{padding:0 18px;text-align:center}
+.pcirc{width:70px;height:70px;background:var(--o);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 22px;font-family:'Oswald',sans-serif;font-size:24px;font-weight:700;color:#fff;position:relative;z-index:1;border:4px solid var(--dk)}
+.pt{font-family:'Oswald',sans-serif;font-size:16px;font-weight:600;text-transform:uppercase;letter-spacing:.5px;margin-bottom:8px;color:#fff}
+.pd{font-size:13px;color:rgba(255,255,255,.42);line-height:1.7}
+
+/* REVIEWS */
+.rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:48px}
+.rcard{background:#fff;border:1px solid var(--bd);padding:26px;position:relative;display:flex;flex-direction:column;gap:14px}
+.rq{position:absolute;top:14px;right:18px;font-family:Georgia,serif;font-size:68px;color:#F0F0F0;line-height:1;pointer-events:none}
+.stars{color:var(--o);font-size:14px;letter-spacing:2px}
+.rtxt{font-size:14px;line-height:1.8;color:#444;flex:1}
+.raut{display:flex;align-items:center;gap:10px;padding-top:10px;border-top:1px solid var(--bd)}
+.rav{width:40px;height:40px;background:#FFF4ED;border:2px solid var(--o);border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:12px;color:var(--o);flex-shrink:0;font-family:'Oswald',sans-serif}
+.rname{font-weight:600;font-size:14px}
+.rloc{font-size:12px;color:var(--mu);margin-top:1px}
+.rplat{font-size:11px;color:var(--o);font-weight:600;letter-spacing:.5px;margin-top:1px}
+
+/* EMERGENCY */
+.emerg{background:var(--blk);padding:56px 0;position:relative;overflow:hidden}
+.emerg::before{content:'⚡';position:absolute;right:4%;top:50%;transform:translateY(-50%);font-size:200px;opacity:.03;pointer-events:none;line-height:1}
+.emerg-in{display:flex;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap}
+.emerg-lbl{display:inline-flex;align-items:center;gap:8px;font-size:11px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--ol);margin-bottom:8px}
+.emerg h2{font-family:'Oswald',sans-serif;font-size:clamp(26px,4vw,42px);font-weight:700;color:#fff;text-transform:uppercase;line-height:1.1}
+.emerg p{font-size:15px;color:rgba(255,255,255,.45);margin-top:6px}
+.btn-o-lg{display:inline-flex;align-items:center;gap:11px;background:var(--o);color:#fff;font-family:'Oswald',sans-serif;font-weight:600;font-size:20px;letter-spacing:1px;text-transform:uppercase;padding:18px 30px;border:2px solid var(--o);cursor:pointer;transition:background .15s;white-space:nowrap}
+.btn-o-lg:hover{background:var(--od);border-color:var(--od)}
+
+/* CONTACT */
+.cont-grid{display:grid;grid-template-columns:1fr 1.4fr;gap:60px;align-items:start}
+.cont-info{display:flex;flex-direction:column;gap:26px}
+.cblk{display:flex;gap:14px;align-items:flex-start}
+.cico{width:48px;height:48px;background:#FFF4ED;border:1px solid #FFD4B8;display:flex;align-items:center;justify-content:center;font-size:21px;flex-shrink:0}
+.clbl{font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--o);margin-bottom:3px}
+.cval{font-size:16px;font-weight:600}
+.csub{font-size:13px;color:var(--mu);margin-top:2px}
+.area-tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:7px}
+.atag{background:var(--lt);border:1px solid var(--bd);font-size:12px;font-weight:500;padding:3px 11px;color:var(--mu)}
+.cont-form{background:var(--lt);padding:32px}
+.cont-form h3{font-family:'Oswald',sans-serif;font-size:21px;font-weight:600;text-transform:uppercase;letter-spacing:.5px;margin-bottom:22px;color:var(--blk)}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.fld{margin-bottom:12px}
+.fld label{display:block;font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--mu);margin-bottom:5px}
+.fld input,.fld select,.fld textarea{width:100%;background:#fff;border:1px solid var(--bd);color:var(--tx);font-family:'Inter',sans-serif;font-size:15px;padding:11px 14px;outline:none;border-radius:2px;transition:border-color .15s,box-shadow .15s;-webkit-appearance:none;appearance:none}
+.fld input:focus,.fld select:focus,.fld textarea:focus{border-color:var(--o);box-shadow:0 0 0 3px rgba(232,93,4,.1)}
+.fld textarea{resize:vertical;min-height:105px}
+.fsub{width:100%;background:var(--o);color:#fff;font-family:'Oswald',sans-serif;font-weight:600;font-size:17px;letter-spacing:1px;text-transform:uppercase;padding:15px;border:none;cursor:pointer;transition:background .15s;margin-top:4px}
+.fsub:hover{background:var(--od)}
+.fnote{font-size:12px;color:var(--mu);text-align:center;margin-top:9px}
+
+/* FOOTER */
+footer{background:var(--blk);padding:48px 0 32px}
+.ft-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:48px;padding-bottom:36px;border-bottom:1px solid rgba(255,255,255,.07);margin-bottom:24px}
+.ft-brand .ftl{font-family:'Oswald',sans-serif;font-weight:700;font-size:21px;color:#fff;letter-spacing:1px;display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.ftl .ftico{width:34px;height:34px;background:var(--o);display:flex;align-items:center;justify-content:center;font-size:17px}
+.ft-brand p{font-size:14px;color:rgba(255,255,255,.38);line-height:1.7;max-width:290px}
+.ft-col h4{font-family:'Oswald',sans-serif;font-size:13px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.45);margin-bottom:14px}
+.ft-col ul{list-style:none;display:flex;flex-direction:column;gap:9px}
+.ft-col ul li a{font-size:14px;color:rgba(255,255,255,.45);transition:color .15s}
+.ft-col ul li a:hover{color:var(--ol)}
+.ft-bot{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.ft-bot p{font-size:13px;color:rgba(255,255,255,.22)}
+.ft-lic{font-size:12px;color:rgba(255,255,255,.22);display:flex;align-items:center;gap:7px}
+.ft-lic span{background:rgba(255,255,255,.06);padding:3px 9px;border:1px solid rgba(255,255,255,.08);font-family:'Oswald',sans-serif;letter-spacing:.5px}
+
+/* REVEAL */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .6s ease,transform .6s ease}
+.rv.vis{opacity:1;transform:translateY(0)}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}
+
+/* BACK TO TOP */
+.btt{position:fixed;bottom:24px;right:24px;width:44px;height:44px;background:var(--o);color:#fff;display:flex;align-items:center;justify-content:center;font-size:18px;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .25s;z-index:100;border:none;border-radius:2px}
+.btt.show{opacity:1;pointer-events:auto}
+
+/* RESPONSIVE */
+@media(max-width:1024px){
+  .srv-grid{grid-template-columns:repeat(2,1fr)}
+  .rev-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:900px){
+  .nav-links,.nav-cta{display:none}
+  .burger{display:flex}
+  .hero-inner{grid-template-columns:1fr;gap:36px}
+  .hero-slash{display:none}
+  .hero{min-height:auto}
+  .why-grid{grid-template-columns:1fr}
+  .why-vis{display:none}
+  .proc-grid{grid-template-columns:repeat(2,1fr);gap:32px}
+  .proc-grid::before{display:none}
+  .cont-grid{grid-template-columns:1fr}
+  .ft-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:640px){
+  .srv-grid{grid-template-columns:1fr}
+  .rev-grid{grid-template-columns:1fr}
+  .proc-grid{grid-template-columns:1fr}
+  .frow{grid-template-columns:1fr}
+  .ft-grid{grid-template-columns:1fr;gap:28px}
+  .si{min-width:130px;font-size:12px;padding:12px 14px}
+  .hero-stats{grid-template-columns:repeat(3,1fr)}
+  .sec{padding:60px 0}
+  .cont-form{padding:22px 18px}
+  .topbar{font-size:11px;padding:7px 0}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <strong>Serving Hattiesburg &amp; Surrounding Areas</strong> &nbsp;·&nbsp;
+  Call or Text: <a href="tel:1111111111">(111) 111-1111</a> &nbsp;·&nbsp;
+  <strong>24/7 Emergency Service</strong>
+</div>
+
+<div class="nav-wrap">
+  <div class="container">
+    <nav class="nav-inner">
+      <a href="#" class="nav-logo">
+        <div class="logo-icon">⚡</div>
+        <div class="logo-txt">C&amp;J Electrical<span>Licensed · Hattiesburg, MS</span></div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#why">Why Us</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="tel:1111111111" class="nav-cta">
+        <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M2 3h6l2 5-2.5 1.5a11 11 0 005 5L14 12l5 2v6a1 1 0 01-1 1A16 16 0 012 4a1 1 0 011-1z"/></svg>
+        (111) 111-1111
+      </a>
+      <div class="burger" id="burg" onclick="toggleNav()"><span></span><span></span><span></span></div>
+    </nav>
+  </div>
+</div>
+
+<nav class="mob-nav" id="mobnav">
+  <a href="#services" onclick="closeNav()">Services</a>
+  <a href="#why" onclick="closeNav()">Why Us</a>
+  <a href="#process" onclick="closeNav()">Process</a>
+  <a href="#reviews" onclick="closeNav()">Reviews</a>
+  <a href="#contact" onclick="closeNav()">Contact</a>
+  <a href="tel:1111111111" class="mob-cta" onclick="closeNav()">⚡ Call (111) 111-1111</a>
+</nav>
+
+<section class="hero">
+  <canvas id="lightning-canvas" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1;opacity:.7"></canvas>
+  <div class="hero-pattern"></div>
+  <div class="hero-slash"></div>
+  <div class="container">
+    <div class="hero-inner">
+      <div>
+        <div class="hero-tag">Licensed &amp; Insured · Hattiesburg, MS</div>
+        <h1>Hattiesburg's<em>Trusted</em>Electricians.</h1>
+        <p class="hero-desc">Residential and commercial electrical work done right, done safe, and done on time. Serving Hattiesburg and surrounding areas for over 15 years.</p>
+        <div class="hero-btns">
+          <a href="tel:1111111111" class="btn-o">
+            <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M2 3h6l2 5-2.5 1.5a11 11 0 005 5L14 12l5 2v6a1 1 0 01-1 1A16 16 0 012 4a1 1 0 011-1z"/></svg>
+            Free Estimate
+          </a>
+          <a href="#contact" class="btn-wh">Request Online →</a>
+        </div>
+        <div class="hero-stats">
+          <div class="hstat"><div class="hstat-n">15+</div><div class="hstat-l">Years Experience</div></div>
+          <div class="hstat"><div class="hstat-n">800+</div><div class="hstat-l">Jobs Completed</div></div>
+          <div class="hstat"><div class="hstat-n">5★</div><div class="hstat-l">Avg Rating</div></div>
+        </div>
+      </div>
+      <div>
+        <div class="trust-card">
+          <h3>Why Homeowners Choose C&amp;J</h3>
+          <div class="tr"><div class="chk">✓</div> Mississippi Licensed &amp; Fully Insured</div>
+          <div class="tr"><div class="chk">✓</div> Flat-Rate Pricing — No Surprise Bills</div>
+          <div class="tr"><div class="chk">✓</div> Same-Day &amp; Emergency Service Available</div>
+          <div class="tr"><div class="chk">✓</div> Residential &amp; Commercial Work</div>
+          <div class="tr"><div class="chk">✓</div> Free Estimates — Zero Obligation</div>
+          <div class="tr"><div class="chk">✓</div> Locally Owned &amp; Operated</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="strip">
+  <div class="strip-in container">
+    <div class="si"><span class="si-ico">🛡️</span>Licensed &amp; Insured</div>
+    <div class="si"><span class="si-ico">⚡</span>Same-Day Service</div>
+    <div class="si"><span class="si-ico">💰</span>Free Estimates</div>
+    <div class="si"><span class="si-ico">🕐</span>24/7 Emergency</div>
+    <div class="si"><span class="si-ico">📋</span>Flat-Rate Pricing</div>
+  </div>
+</div>
+
+<section class="sec" id="services">
+  <div class="container">
+    <div class="rv">
+      <div class="eyebrow">What We Do</div>
+      <h2 class="sec-h">Our Electrical Services</h2>
+      <p class="sec-p">From a tripped breaker to a full rewire — here's what C&amp;J handles for Hattiesburg homeowners and businesses.</p>
+    </div>
+    <div class="srv-grid">
+      <div class="srv rv d1">
+        <div class="srv-ico">🏠</div>
+        <div class="srv-t">Residential Electrical</div>
+        <p class="srv-d">Outlets, switches, ceiling fans, lighting upgrades, whole-home rewiring — everything your home needs, done to Mississippi code.</p>
+        <div class="srv-lnk">Get a Free Estimate →</div>
+      </div>
+      <div class="srv rv d2">
+        <div class="srv-ico">🏢</div>
+        <div class="srv-t">Commercial Electrical</div>
+        <p class="srv-d">Office fit-outs, retail spaces, warehouses, and tenant improvements. We work around your hours to minimize downtime.</p>
+        <div class="srv-lnk">Get a Free Estimate →</div>
+      </div>
+      <div class="srv rv d3">
+        <div class="srv-ico">🔌</div>
+        <div class="srv-t">Panel Upgrades</div>
+        <p class="srv-d">Running a 100-amp panel? We upgrade to 200-amp service so your home can safely handle modern electrical loads.</p>
+        <div class="srv-lnk">Get a Free Estimate →</div>
+      </div>
+      <div class="srv rv d1">
+        <div class="srv-ico">🚨</div>
+        <div class="srv-t">Emergency Repairs</div>
+        <p class="srv-d">Electrical emergencies don't keep business hours. We offer 24/7 emergency response throughout Hattiesburg and the surrounding area.</p>
+        <div class="srv-lnk">Call Now →</div>
+      </div>
+      <div class="srv rv d2">
+        <div class="srv-ico">🚗</div>
+        <div class="srv-t">EV Charger Installation</div>
+        <p class="srv-d">Level 1 and Level 2 home EV charger installation. Wake up every morning with a full charge, ready to go.</p>
+        <div class="srv-lnk">Get a Free Estimate →</div>
+      </div>
+      <div class="srv rv d3">
+        <div class="srv-ico">🔍</div>
+        <div class="srv-t">Inspections &amp; Code Work</div>
+        <p class="srv-d">Buying or selling a home? We inspect electrical systems and bring older wiring up to current Mississippi code.</p>
+        <div class="srv-lnk">Get a Free Estimate →</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec-lt" id="why">
+  <div class="container">
+    <div class="why-grid">
+      <div class="why-vis rv">
+        <div class="why-img">
+          <svg width="72" height="72" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+          <span>Add your team photo here</span>
+        </div>
+        <div class="why-acc"></div>
+        <div class="why-badge"><div class="wb-n">15+</div><div class="wb-l">Years in Hattiesburg</div></div>
+      </div>
+      <div>
+        <div class="eyebrow rv">Why Choose C&amp;J</div>
+        <h2 class="sec-h rv">The Difference You'll Notice</h2>
+        <p class="sec-p rv">We know you have options. Here's why Hattiesburg homeowners keep calling C&amp;J — and keep referring their neighbors.</p>
+        <div class="why-pts">
+          <div class="wpt rv"><div class="wn">01</div><div><div class="wpt-t">Honest, Flat-Rate Pricing</div><div class="wpt-d">You get a clear quote before a single wire is touched. No hourly surprises, no hidden fees. What we quote is what you pay.</div></div></div>
+          <div class="wpt rv"><div class="wn">02</div><div><div class="wpt-t">Fully Licensed &amp; Insured in Mississippi</div><div class="wpt-d">Every job is performed by a licensed electrician and covered by full liability insurance — protecting you and your property.</div></div></div>
+          <div class="wpt rv"><div class="wn">03</div><div><div class="wpt-t">We Show Up When We Say We Will</div><div class="wpt-d">We give you an arrival window and we hit it. If anything changes, we call you first. Your time matters.</div></div></div>
+          <div class="wpt rv"><div class="wn">04</div><div><div class="wpt-t">We Leave It Clean</div><div class="wpt-d">Our crew cleans up after every single job. You won't be left with a mess to deal with after we're gone.</div></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec-dk" id="process">
+  <div class="container">
+    <div style="text-align:center" class="rv">
+      <div class="eyebrow">How It Works</div>
+      <h2 class="sec-h" style="color:#fff">Simple Process. No Surprises.</h2>
+      <p class="sec-p sec-p-lt" style="margin:12px auto 0;text-align:center">Here's exactly what to expect when you hire C&amp;J Electrical — from first call to finished job.</p>
+    </div>
+    <div class="proc-grid">
+      <div class="pstep rv d1"><div class="pcirc">1</div><div class="pt">Call or Request Online</div><p class="pd">Give us a call or fill out our form. Describe what you need and we'll respond fast.</p></div>
+      <div class="pstep rv d2"><div class="pcirc">2</div><div class="pt">Free On-Site Estimate</div><p class="pd">We come out, assess the job, and give you a flat-rate quote. No charge, no obligation.</p></div>
+      <div class="pstep rv d3"><div class="pcirc">3</div><div class="pt">We Get to Work</div><p class="pd">Approved? We schedule quickly and show up with everything to finish the job right.</p></div>
+      <div class="pstep rv d3"><div class="pcirc">4</div><div class="pt">Done &amp; Cleaned Up</div><p class="pd">Job complete, workspace cleaned, and you're only charged exactly what was quoted.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="reviews">
+  <div class="container">
+    <div class="rv" style="display:flex;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;gap:14px">
+      <div>
+        <div class="eyebrow">Customer Reviews</div>
+        <h2 class="sec-h">What Our Customers Say</h2>
+      </div>
+      <div style="text-align:right">
+        <div style="font-family:'Oswald',sans-serif;font-size:46px;font-weight:700;color:var(--o);line-height:1">5.0</div>
+        <div style="color:var(--o);font-size:16px;letter-spacing:3px">★★★★★</div>
+        <div style="font-size:13px;color:var(--mu);margin-top:3px">Based on 80+ reviews</div>
+      </div>
+    </div>
+    <div class="rev-grid">
+      <div class="rcard rv d1">
+        <div class="rq">"</div>
+        <div class="stars">★★★★★</div>
+        <p class="rtxt">C&amp;J came out the same afternoon I called about a tripping breaker. Diagnosed and fixed in under an hour. Price was exactly what they quoted. Couldn't ask for better service.</p>
+        <div class="raut"><div class="rav">TM</div><div><div class="rname">Terry M.</div><div class="rloc">Hattiesburg, MS</div><div class="rplat">Google Review</div></div></div>
+      </div>
+      <div class="rcard rv d2">
+        <div class="rq">"</div>
+        <div class="stars">★★★★★</div>
+        <p class="rtxt">Had them do a 200-amp panel upgrade on my house. Professional from start to finish — showed up on time, explained everything, left the place spotless. Already referred two neighbors.</p>
+        <div class="raut"><div class="rav">SR</div><div><div class="rname">Sandra R.</div><div class="rloc">Petal, MS</div><div class="rplat">Google Review</div></div></div>
+      </div>
+      <div class="rcard rv d3">
+        <div class="rq">"</div>
+        <div class="stars">★★★★★</div>
+        <p class="rtxt">Used C&amp;J to rewire my auto shop. They worked around our hours so we didn't lose a day. Straight shooters, quality work, fair price. The only electricians I'll call from now on.</p>
+        <div class="raut"><div class="rav">DK</div><div><div class="rname">Derek K.</div><div class="rloc">Laurel, MS</div><div class="rplat">Facebook Review</div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="emerg">
+  <div class="container">
+    <div class="emerg-in">
+      <div class="rv">
+        <div class="emerg-lbl">⚡ Available Around the Clock</div>
+        <h2 class="sec-h" style="color:#fff">Electrical Emergency?<br>We Pick Up.</h2>
+        <p>Don't wait — electrical problems can be dangerous. Call us now, we'll be there.</p>
+      </div>
+      <div class="rv">
+        <a href="tel:1111111111" class="btn-o-lg">
+          <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M2 3h6l2 5-2.5 1.5a11 11 0 005 5L14 12l5 2v6a1 1 0 01-1 1A16 16 0 012 4a1 1 0 011-1z"/></svg>
+          (111) 111-1111
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section class="sec sec-lt" id="contact">
+  <div class="container">
+    <div class="cont-grid">
+      <div>
+        <div class="eyebrow rv">Get In Touch</div>
+        <h2 class="sec-h rv">Request a Free Estimate</h2>
+        <p class="sec-p rv" style="margin-bottom:32px">Call us, text us, or fill out the form. We'll get back to you within a few hours during business hours.</p>
+        <div class="cont-info">
+          <div class="cblk rv"><div class="cico">📞</div><div><div class="clbl">Phone &amp; Text</div><div class="cval"><a href="tel:1111111111" style="color:var(--o)">(111) 111-1111</a></div><div class="csub">Call or text — 24/7 for emergencies</div></div></div>
+          <div class="cblk rv"><div class="cico">🕐</div><div><div class="clbl">Business Hours</div><div class="cval">Monday – Saturday: 7am – 6pm</div><div class="csub">24/7 emergency service available</div></div></div>
+          <div class="cblk rv"><div class="cico">📍</div><div><div class="clbl">Service Area</div><div class="cval">Hattiesburg, MS &amp; Surrounding Areas</div><div class="area-tags"><span class="atag">Hattiesburg</span><span class="atag">Petal</span><span class="atag">Laurel</span><span class="atag">Purvis</span><span class="atag">Oak Grove</span><span class="atag">Sumrall</span><span class="atag">Columbia</span></div></div></div>
+        </div>
+      </div>
+      <div class="cont-form rv">
+        <h3>Tell Us About Your Project</h3>
+        <form onsubmit="handleSubmit(event)" novalidate>
+          <div class="frow">
+            <div class="fld"><label for="fn">First Name *</label><input type="text" id="fn" placeholder="John" required autocomplete="given-name"></div>
+            <div class="fld"><label for="ln">Last Name</label><input type="text" id="ln" placeholder="Smith" autocomplete="family-name"></div>
+          </div>
+          <div class="frow">
+            <div class="fld"><label for="ph">Phone *</label><input type="tel" id="ph" placeholder="(601) 555-0100" required autocomplete="tel"></div>
+            <div class="fld"><label for="em">Email</label><input type="email" id="em" placeholder="john@email.com" autocomplete="email"></div>
+          </div>
+          <div class="fld">
+            <label for="sv">Service Needed</label>
+            <select id="sv">
+              <option value="">Select a service...</option>
+              <option>Residential Wiring / Rewiring</option>
+              <option>Panel Upgrade</option>
+              <option>Commercial Electrical</option>
+              <option>Outlet / Switch Installation</option>
+              <option>Lighting Installation</option>
+              <option>EV Charger Installation</option>
+              <option>Emergency Repair</option>
+              <option>Inspection / Code Work</option>
+              <option>Other / Not Sure</option>
+            </select>
+          </div>
+          <div class="fld"><label for="msg">Describe the Job</label><textarea id="msg" placeholder="Tell us what you need — include your city and the best time to reach you."></textarea></div>
+          <button type="submit" class="fsub" id="fsub">Send Request — It's Free</button>
+          <p class="fnote">We typically respond within a few hours. For emergencies, call directly.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="ft-grid">
+      <div class="ft-brand">
+        <div class="ftl"><div class="ftico">⚡</div>C&amp;J Electrical</div>
+        <p>Licensed electricians serving Hattiesburg, MS and surrounding areas for over 15 years. Residential, commercial, and emergency electrical services.</p>
+      </div>
+      <div class="ft-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Residential</a></li>
+          <li><a href="#services">Commercial</a></li>
+          <li><a href="#services">Panel Upgrades</a></li>
+          <li><a href="#services">Emergency Repairs</a></li>
+          <li><a href="#services">EV Chargers</a></li>
+          <li><a href="#services">Inspections</a></li>
+        </ul>
+      </div>
+      <div class="ft-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#why">Why Choose Us</a></li>
+          <li><a href="#process">Our Process</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#contact">Free Estimate</a></li>
+          <li><a href="tel:1111111111">(111) 111-1111</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="ft-bot">
+      <p>© 2025 C&amp;J Electrical · Hattiesburg, MS · All Rights Reserved</p>
+      <div class="ft-lic"><span>MS Licensed Electrician</span><span>Fully Insured</span></div>
+    </div>
+  </div>
+</footer>
+
+<button class="btt" id="btt" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script>
+function toggleNav(){
+  const b=document.getElementById('burg'),m=document.getElementById('mobnav');
+  const o=m.classList.toggle('open');
+  b.classList.toggle('open',o);
+  document.body.style.overflow=o?'hidden':'';
+}
+function closeNav(){
+  document.getElementById('burg').classList.remove('open');
+  document.getElementById('mobnav').classList.remove('open');
+  document.body.style.overflow='';
+}
+// close on outside tap
+document.getElementById('mobnav').addEventListener('click',function(e){if(e.target===this)closeNav()});
+
+// scroll reveal
+const obs=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vis');obs.unobserve(e.target)}});
+},{threshold:0.08,rootMargin:'0px 0px -36px 0px'});
+document.querySelectorAll('.rv').forEach(el=>obs.observe(el));
+
+// back to top
+const btt=document.getElementById('btt');
+window.addEventListener('scroll',()=>btt.classList.toggle('show',scrollY>400),{passive:true});
+
+// form
+function handleSubmit(e){
+  e.preventDefault();
+  const fn=document.getElementById('fn').value.trim();
+  const ph=document.getElementById('ph').value.trim();
+  if(!fn){alert('Please enter your name.');return}
+  if(!ph){alert('Please enter your phone number.');return}
+  const btn=document.getElementById('fsub');
+  btn.textContent="✓ Sent! We'll be in touch soon.";
+  btn.style.background='#10b981';
+  btn.disabled=true;
+  setTimeout(()=>{btn.textContent="Send Request — It's Free";btn.style.background='';btn.disabled=false;e.target.reset()},5000);
+}
+
+// smooth scroll
+document.querySelectorAll('a[href^="#"]').forEach(a=>{
+  a.addEventListener('click',function(e){
+    const id=this.getAttribute('href').slice(1);
+    if(!id)return;
+    const el=document.getElementById(id);
+    if(el){e.preventDefault();window.scrollTo({top:el.getBoundingClientRect().top+scrollY-72,behavior:'smooth'})}
+  });
+});
+
+// ── STORM LIGHTNING ──────────────────────────────────────────────────────────
+(function(){
+  const canvas = document.getElementById('lightning-canvas');
+  if (!canvas) return;
+  const ctx = canvas.getContext('2d');
+  let W, H, raf;
+
+  function resize() {
+    const hero = canvas.parentElement;
+    W = canvas.width  = hero.offsetWidth;
+    H = canvas.height = hero.offsetHeight;
+  }
+  resize();
+  window.addEventListener('resize', resize, { passive: true });
+
+  // ── Build bolt as a TRUNK path + separate BRANCH paths ──────────────────
+  // Trunk is one continuous jagged line from top to bottom.
+  // Branches are separate shorter jagged lines forking off trunk points.
+  function buildBolt() {
+    // start at top, random x
+    const sx = W * (0.15 + Math.random() * 0.7);
+    const sy = 0;
+    const ey = H * (0.5 + Math.random() * 0.45);
+
+    // Build one jagged path by walking downward with random x drift
+    function makePath(x1, y1, x2, y2, roughness, minSeg) {
+      // Recursive midpoint displacement — returns ordered array of [x,y] points
+      function displace(ax, ay, bx, by, depth) {
+        const len = Math.hypot(bx - ax, by - ay);
+        if (len < minSeg || depth > 8) return [[ax, ay], [bx, by]];
+
+        // perpendicular offset only (no along-path shift so it always progresses)
+        const dx = bx - ax, dy = by - ay;
+        const nx = -dy / len, ny = dx / len; // unit normal
+        const offset = (Math.random() - 0.5) * len * roughness;
+        const mx = (ax + bx) / 2 + nx * offset;
+        const my = (ay + by) / 2 + ny * offset;
+
+        const left  = displace(ax, ay, mx, my, depth + 1);
+        const right = displace(mx, my, bx, by, depth + 1);
+        // merge: left already ends at mx,my and right starts there
+        return [...left.slice(0, -1), ...right];
+      }
+      return displace(x1, y1, x2, y2, 0);
+    }
+
+    // trunk points
+    const trunkPts = makePath(sx, sy, sx + (Math.random()-0.5)*W*0.3, ey, 0.55, 12);
+
+    // convert points to segments
+    function ptsToSegs(pts, depth) {
+      const segs = [];
+      for (let i = 0; i < pts.length - 1; i++) {
+        segs.push({ x1: pts[i][0], y1: pts[i][1], x2: pts[i+1][0], y2: pts[i+1][1], depth });
+      }
+      return segs;
+    }
+
+    const trunk = ptsToSegs(trunkPts, 0);
+
+    // branches — pick a few random trunk points to fork from
+    const branches = [];
+    const numBranches = 2 + Math.floor(Math.random() * 3);
+    const used = new Set();
+    for (let b = 0; b < numBranches; b++) {
+      // pick a trunk point in the middle 60% (not too near top or tip)
+      let idx;
+      for (let tries = 0; tries < 12; tries++) {
+        idx = Math.floor(trunkPts.length * (0.2 + Math.random() * 0.6));
+        if (!used.has(idx)) { used.add(idx); break; }
+      }
+      const [bsx, bsy] = trunkPts[idx];
+      // branch goes at an angle away from trunk direction, shorter
+      const angle = (Math.random() < 0.5 ? 1 : -1) * (0.3 + Math.random() * 0.5);
+      const len   = H * (0.12 + Math.random() * 0.2);
+      const bex   = bsx + Math.sin(angle) * len;
+      const bey   = bsy + Math.cos(angle) * len * 0.8;
+      const bPts  = makePath(bsx, bsy, bex, bey, 0.5, 14);
+      branches.push(ptsToSegs(bPts, 1));
+    }
+
+    return { trunk, branches };
+  }
+
+  // ── Draw a set of segments at given alpha ────────────────────────────────
+  function drawSegs(segs, alpha, depth) {
+    if (!segs.length || alpha < 0.01) return;
+    const isB  = depth > 0;
+    const fade = isB ? 0.6 : 1.0;
+    const a    = alpha * fade;
+    const w    = isB ? 1.2 : 2.2;
+
+    segs.forEach(seg => {
+      // outer glow
+      ctx.beginPath(); ctx.moveTo(seg.x1,seg.y1); ctx.lineTo(seg.x2,seg.y2);
+      ctx.strokeStyle = `rgba(80,160,255,${a*0.07})`; ctx.lineWidth = w*20; ctx.lineCap='round'; ctx.stroke();
+      // mid glow
+      ctx.beginPath(); ctx.moveTo(seg.x1,seg.y1); ctx.lineTo(seg.x2,seg.y2);
+      ctx.strokeStyle = `rgba(130,195,255,${a*0.18})`; ctx.lineWidth = w*7; ctx.stroke();
+      // inner bright
+      ctx.beginPath(); ctx.moveTo(seg.x1,seg.y1); ctx.lineTo(seg.x2,seg.y2);
+      ctx.strokeStyle = `rgba(200,230,255,${a*0.55})`; ctx.lineWidth = w*1.8; ctx.stroke();
+      // white core
+      ctx.beginPath(); ctx.moveTo(seg.x1,seg.y1); ctx.lineTo(seg.x2,seg.y2);
+      ctx.strokeStyle = `rgba(255,255,255,${a*0.88})`; ctx.lineWidth = Math.max(0.3, w*0.35); ctx.stroke();
+    });
+  }
+
+  // ── Strike state machine ─────────────────────────────────────────────────
+  let bolt = null, phase = 'wait', phaseFrame = 0, waitLen = 0, alpha = 0;
+
+  const WAIT_MIN   = 80;
+  const WAIT_MAX   = 200;
+  const GROW_FRAMES = 6;
+  const HOLD_MIN   = 14;
+  const HOLD_MAX   = 32;
+  const FADE_FRAMES = 32;
+
+  function nextWait() {
+    phase = 'wait'; phaseFrame = 0; bolt = null;
+    waitLen = WAIT_MIN + Math.floor(Math.random() * (WAIT_MAX - WAIT_MIN));
+  }
+  nextWait();
+
+  function loop() {
+    ctx.clearRect(0, 0, W, H);
+    phaseFrame++;
+
+    if (phase === 'wait') {
+      if (phaseFrame >= waitLen) {
+        bolt = buildBolt(); alpha = 1.0; phase = 'grow'; phaseFrame = 0;
+      }
+
+    } else if (phase === 'grow') {
+      // reveal trunk first, then branches fade in
+      const p = Math.min(1, phaseFrame / GROW_FRAMES);
+      const trunkEnd = Math.floor(bolt.trunk.length * p);
+      drawSegs(bolt.trunk.slice(0, trunkEnd), alpha, 0);
+      if (p > 0.5) {
+        const bp = (p - 0.5) * 2;
+        bolt.branches.forEach(br => {
+          const end = Math.floor(br.length * bp);
+          drawSegs(br.slice(0, end), alpha * 0.75, 1);
+        });
+      }
+      if (phaseFrame >= GROW_FRAMES) {
+        phase = 'hold'; phaseFrame = 0;
+        waitLen = HOLD_MIN + Math.floor(Math.random() * (HOLD_MAX - HOLD_MIN));
+      }
+
+    } else if (phase === 'hold') {
+      const flicker = 0.78 + 0.22 * Math.sin(phaseFrame * 2.1);
+      drawSegs(bolt.trunk, alpha * flicker, 0);
+      bolt.branches.forEach(br => drawSegs(br, alpha * flicker * 0.75, 1));
+      if (phaseFrame >= waitLen) { phase = 'fade'; phaseFrame = 0; }
+
+    } else if (phase === 'fade') {
+      alpha = Math.max(0, 1 - phaseFrame / FADE_FRAMES);
+      drawSegs(bolt.trunk, alpha, 0);
+      bolt.branches.forEach(br => drawSegs(br, alpha * 0.75, 1));
+      if (phaseFrame >= FADE_FRAMES) nextWait();
+    }
+
+    raf = requestAnimationFrame(loop);
+  }
+
+  const heroEl = canvas.parentElement;
+  new IntersectionObserver(entries => {
+    if (entries[0].isIntersecting) { if (!raf) raf = requestAnimationFrame(loop); }
+    else { cancelAnimationFrame(raf); raf = null; }
+  }, { threshold: 0.01 }).observe(heroEl);
+
+  raf = requestAnimationFrame(loop);
+})();
+</script>
+</body>
+</html>
